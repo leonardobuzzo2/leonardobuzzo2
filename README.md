@@ -8,6 +8,14 @@ Comecei na área administrativa, passei por testes de software e hoje desenvolvo
 
 ## Projetos
 
+### [OrderFlow: pedidos event-driven com Kafka](projetos/orderflow.md)
+
+API de pedidos em .NET 9 que responde em milissegundos publicando eventos no Apache Kafka, enquanto estoque, notificação e pagamento são processados de forma assíncrona por serviços independentes — com idempotência, retry e Dead Letter Topic. [Ver o código](https://github.com/leonardobuzzo2/orderflow)
+
+`C#` `.NET 9` `Apache Kafka` `Docker`
+
+[![Arquitetura event-driven do OrderFlow](imagens/orderflow-arquitetura.png)](projetos/orderflow.md)
+
 ### [Controle de estoque e vendas](projetos/controle-de-estoque.md)
 
 Sistema completo para uma revenda familiar: estoque, vendas, caixa, pedidos e relatórios. Substituiu um sistema antigo, com os dados migrados, e lê o PDF do fornecedor para dar entrada nas mercadorias.
@@ -45,12 +53,13 @@ Vitrine digital de uma revendedora de moda íntima, com calculadora de tamanho, 
 | Área | Ferramentas |
 |---|---|
 | Backend | C#, .NET, Node.js, Express, Python |
+| Mensageria e eventos | Apache Kafka, arquitetura event-driven |
 | Frontend | React, TypeScript, JavaScript, Three.js |
 | Banco de dados | SQL Server, SQLite |
 | IA e automação | Servidores MCP, API do Claude, agentes no Claude Code |
 
 ## Sobre o código
 
-O código do site da Irenoca está aberto para consulta. O dos outros projetos é privado. Posso apresentar os sistemas e explicar as decisões técnicas em uma conversa.
+O código do OrderFlow e do site da Irenoca está aberto para consulta. O dos outros projetos é privado. Posso apresentar os sistemas e explicar as decisões técnicas em uma conversa.
 
 As imagens usam dados de demonstração. © Leonardo Buzzo. Todos os direitos reservados.
